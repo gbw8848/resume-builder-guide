@@ -1,0 +1,13 @@
+Jordan Example
+jordan@example.com
+
+EXPERIENCE
+Data Analyst | Juniper Demo | May 2023 - June 2025
+- Reduced monthly reporting time by 37% by automating three SQL queries.
+- Built a weekly dashboard for eight support teams.
+
+EDUCATION
+BS in Statistics | Example University | 2023
+
+SKILLS
+SQL, Python, Excel
