@@ -5,7 +5,7 @@ Practical guides for job seekers who want to compare costs, check file formats a
 ## Guides
 
 <!-- guides -->
-- **A001** · [Which resume builders let you download a PDF for free?](articles/A001-free-resume-builders.md)
+- **A001** · [Why "Free" Resume Builders Charge at Download (And 4 Truly Free Alternatives Without a Credit Card in 2026)](articles/A001-free-resume-builders.md)
 
 ## Free resources
 
